@@ -31,6 +31,10 @@
 - **Ready-made crafts.** Templates for maps (T16 / T16.5 Alchemy + Scour with goals such as More
   Currency), cluster jewels, Alt/Aug + Regal + Exalt, Chaos spam and more. Each template
   explains how it crafts, and PoE 2 gets its own.
+- **Must-have and bonus targets.** Mark the modifier you need, and add the ones you'd like as
+  *bonus* (a line starting with `?`, or **Add as bonus** in the Mod Picker). The craft runs on
+  the must-haves, keeps any bonus that lands, and can try one extra Exalt or Augmentation for a
+  bonus, but only when it can still land, so the must-haves are never at risk.
 - **Mod Picker and base picker.** Browse every modifier an item can roll, with tiers, item levels
   and weights. Pick bases by slot and attribute, with their art, stats and implicits.
 - **Quick Buy.** One click opens a ready-made search on the official trade site: maps to craft,
