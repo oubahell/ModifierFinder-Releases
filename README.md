@@ -103,8 +103,10 @@ use it at your own risk. This project is not affiliated with or endorsed by Grin
 
 ## License
 
-Released under the [MIT License](LICENSE): free to use, change and share, with the copyright
-notice kept.
+Modifier Finder is **freeware** ([LICENSE](LICENSE)), © ObaiDa.A (oubahell). It is free for
+everyone, including crafting items in the game and trading or selling them. You may not sell, rent
+or re-upload the app, put it in a paid product, change it, or present it as your own. Share the
+[download page](../../releases) instead.
 
 <br>
 
